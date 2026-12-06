@@ -193,7 +193,7 @@ Python • Django • Django ORM • MySQL • Bootstrap • JavaScript • Gemi
 
 ### 🔗 Links
 
-[💻 GitHub Repository](https://github.com/Gurappa41/YOUR-BOOKMYSTAY-REPO)
+[💻 GitHub Repository](https://github.com/Gurappa41/BookMyStay-with-AI-Travel-Assitent)
 
 ---
 
@@ -213,7 +213,7 @@ Python • TensorFlow • CNN • OpenCV • NumPy • Pandas
 
 ### 🔗 Links
 
-[💻 GitHub Repository](https://github.com/Gurappa41/YOUR-LIVER-CIRRHOSIS-REPO)
+[💻 GitHub Repository](https://github.com/Gurappa41/Liver-Chirossis-Detection)
 
 ---
 
@@ -233,7 +233,7 @@ Python • Django • HTML • CSS • Bootstrap • JavaScript • REST API
 
 ### 🔗 Links
 
-[💻 GitHub Repository](https://github.com/Gurappa41/YOUR-WEATHER-DASHBOARD-REPO)
+[💻 GitHub Repository](https://github.com/Gurappa41/Weather-Dashboard)
 
 ---
 
